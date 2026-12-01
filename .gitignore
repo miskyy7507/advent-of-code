@@ -1,0 +1,6 @@
+input
+input.txt
+
+# build artifacts
+a.out
+build/
