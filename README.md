@@ -2,7 +2,7 @@
 
 My solutions to the riddles from [AoC 2026](https://adventofcode.com/2026). Using a different language for each day throughout.
 
-- Day 1: ???
+- Day 1: C++
 - Day 2: ???
 - Day 3: ???
 - Day 4: ???
