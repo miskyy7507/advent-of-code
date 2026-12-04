@@ -1,12 +1,12 @@
 from itertools import product
 
 # my first approach for part one. genuinely ass looking code, but i'll leave it for others to laugh at :)
-for i in range(rows-1):
-   for j in range(columns-1):
-       if map_rows[i][j] == '#':
-           for k in range(j+1, columns):
-               if map_rows[i][k] == '#' and (i+k-j) < rows and map_rows[i+k-j][j] == '#' and map_rows[i+k-j][k] == '#':
-                   squares += 1
+#for i in range(rows-1):
+#   for j in range(columns-1):
+#       if map_rows[i][j] == '#':
+#           for k in range(j+1, columns):
+#               if map_rows[i][k] == '#' and (i+k-j) < rows and map_rows[i+k-j][j] == '#' and map_rows[i+k-j][k] == '#':
+#                   squares += 1
 
 # much better looking second iteration of the code above, now supporting rotated squares!(tm)
 def find_squares(forest_map: list[str], rotated=False) -> int:
