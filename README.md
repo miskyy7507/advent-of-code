@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-My solutions to the riddles from [AoC 2026](https://adventofcode.com/2026).
+My solutions to the puzzles from [AoC 2026](https://adventofcode.com/2026).
 Using a different language for each day throughout. Simply put your input file
 (with the name "input.txt"), build the program and run it.
 
