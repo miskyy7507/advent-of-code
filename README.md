@@ -4,7 +4,7 @@ My solutions to the riddles from [AoC 2026](https://adventofcode.com/2026). Usin
 
 - Day 1: C++
 - Day 2: C
-- Day 3: ???
+- Day 3: Python
 - Day 4: ???
 - Day 5: ???
 - Day 6: ???
