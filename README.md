@@ -7,7 +7,7 @@ Using a different language for each day throughout. Simply put your input file
 - Day 1: C++
 - Day 2: C
 - Day 3: Python
-- Day 4: ???
+- Day 4: Java
 - Day 5: ???
 - Day 6: ???
 - Day 7: ???

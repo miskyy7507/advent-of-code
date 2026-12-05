@@ -1,6 +1,6 @@
-input
-input.txt
+input*
 
 # build artifacts
 a.out
 build/
+*.class
